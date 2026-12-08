@@ -96,3 +96,12 @@ npm run dev
 - React 18
 - fal.ai (Nano Banana Pro, Nano Banana Lite, GPT Image 2, Bria background removal)
 - HTML Canvas
+
+
+## 📦 Model Weights
+Model weights are for non-commercial research unless stated otherwise.
+Check model card for extra constraints.
+## ⚠️ Limitation
+No guarantee of safety or fairness.
+## 📄 License
+MIT
